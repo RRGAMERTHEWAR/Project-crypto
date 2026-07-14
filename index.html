@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DemocracyCraft Crypto — Purchase virtual mining rigs and mine DemocracyCraft Coin (DCC) in the DemocracyCraft Minecraft server economy.">
+  <meta name="theme-color" content="#060a13">
+
+  <!-- Security Headers (meta equivalents) -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval'; img-src 'self' data: https://cdn.discordapp.com; font-src 'self' https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;">
+
+  <title>DemocracyCraft Crypto — Virtual Mining Platform</title>
+
+  <!-- Favicon (emoji-based) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛏️</text></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#home" onclick="App.navigate('home'); return false;">
+        <span class="nav__logo-icon">⛏️</span>
+        <span class="nav__logo-text">DemocracyCraft Crypto</span>
+      </a>
+
+      <div class="nav__links" id="nav-links">
+        <!-- Populated by App.updateNav() -->
+      </div>
+
+      <div class="nav__controls">
+        <div class="nav__auth" id="nav-auth">
+          <!-- Populated by App.updateNav() -->
+        </div>
+
+        <button class="nav__toggle" id="nav-toggle" onclick="document.getElementById('nav-links').classList.toggle('nav__links--open')" aria-label="Toggle navigation">
+          ☰
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main">
+    <div id="app-content">
+      <!-- Pages rendered here by SPA router -->
+      <div style="display:flex;align-items:center;justify-content:center;min-height:80vh;flex-direction:column;gap:1rem;">
+        <div style="font-size:3rem;">⛏️</div>
+        <div style="color:#94a3b8;font-family:'Outfit',sans-serif;font-size:1.2rem;">Loading DemocracyCraft Crypto...</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__left">
+      <span class="footer__brand">⛏️ DemocracyCraft Crypto</span> — Virtual Mining Platform
+    </div>
+    <div class="footer__right">
+      <a href="#home" class="footer__link" onclick="App.navigate('home'); return false;">Home</a>
+      <a href="#shop" class="footer__link" onclick="App.navigate('shop'); return false;">Shop</a>
+      <a href="#market" class="footer__link" onclick="App.navigate('market'); return false;">Market</a>
+      <a href="#support" class="footer__link" onclick="App.navigate('support'); return false;">Support</a>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div id="toast-container"></div>
+
+  <!-- Scripts (order matters: dependencies first) -->
+  <script src="js/store.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/mining.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="pages/home.js"></script>
+  <script src="pages/shop.js"></script>
+  <script src="pages/market.js"></script>
+  <script src="pages/support.js"></script>
+  <script src="pages/dashboard.js"></script>
+  <script src="pages/history.js"></script>
+  <script src="pages/subscriptions.js"></script>
+  <script src="pages/admin.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
